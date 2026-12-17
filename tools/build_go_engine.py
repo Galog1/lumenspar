@@ -48,7 +48,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent / "go_engine"
 OUT = ROOT / "lumenspar" / "gamedata"
 GO_REPO = "https://github.com/frzyc/genshin-optimizer.git"
-GO_COMMIT = "05c370688e1acb500e7eb92e1c737d48150ab595"   # 2026-10-10
+GO_COMMIT = "39eccbe92791c5ca4f43d52dbfc91c93378f6bd0"   # 2026-11-22
 CONTAINER = "registry.fedoraproject.org/fedora-toolbox:44"
 
 SPARSE = ["/LICENSE", "/tsconfig.base.json", "/package.json", "/libs/"]

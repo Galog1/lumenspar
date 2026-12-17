@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-11T19:12:10+00:00",
+ "generated": "2026-12-17T21:13:36+00:00",
  "source": "paimon.moe (MIT)",
  "characters": [
   {
@@ -1618,6 +1618,68 @@
    ],
    "timezoneDependent": true,
    "version": "7.1"
+  },
+  {
+   "name": "Void Star's Advent",
+   "start": "2026-10-13 18:00:00",
+   "end": "2026-11-03 14:59:59",
+   "featured": [
+    "skirk",
+    "escoffier"
+   ],
+   "featuredRare": [
+    "dahlia",
+    "candace",
+    "mika"
+   ],
+   "version": "7.1"
+  },
+  {
+   "name": "Myriad Patterns Unfold",
+   "start": "2026-11-04 06:00:00",
+   "end": "2026-11-24 17:59:59",
+   "featured": [
+    "mitya",
+    "furina"
+   ],
+   "featuredRare": [
+    "valeriy",
+    "charlotte",
+    "rosaria"
+   ],
+   "timezoneDependent": true,
+   "version": "7.2"
+  },
+  {
+   "name": "Harmonious Abundance",
+   "start": "2026-11-24 18:00:00",
+   "end": "2026-12-15 14:59:59",
+   "featured": [
+    "zibai",
+    "linnea"
+   ],
+   "featuredRare": [
+    "illuga",
+    "aino",
+    "ningguang"
+   ],
+   "version": "7.2"
+  },
+  {
+   "name": "Darkest Night Turns to Dawn",
+   "start": "2026-12-16 06:00:00",
+   "end": "2027-01-05 17:59:59",
+   "featured": [
+    "anastasya",
+    "danica"
+   ],
+   "featuredRare": [
+    "alyosha",
+    "layla",
+    "sucrose"
+   ],
+   "timezoneDependent": true,
+   "version": "7.3"
   }
  ],
  "weapons": [
@@ -3459,6 +3521,76 @@
    ],
    "timezoneDependent": true,
    "version": "7.1"
+  },
+  {
+   "name": "Epitome Invocation",
+   "start": "2026-10-13 18:00:00",
+   "end": "2026-11-03 14:59:59",
+   "featured": [
+    "azurelight",
+    "symphonist_of_scents"
+   ],
+   "featuredRare": [
+    "sturdy_bone",
+    "sacrificial_greatsword",
+    "favonius_lance",
+    "the_widsith",
+    "sacrificial_bow"
+   ],
+   "version": "7.1"
+  },
+  {
+   "name": "Epitome Invocation",
+   "start": "2026-11-04 06:00:00",
+   "end": "2026-11-24 17:59:59",
+   "featured": [
+    "starsealed_edict",
+    "splendor_of_tranquil_waters"
+   ],
+   "featuredRare": [
+    "the_dockhands_assistant",
+    "prospectors_drill",
+    "dawning_frost",
+    "rainslasher",
+    "rust"
+   ],
+   "timezoneDependent": true,
+   "version": "7.2"
+  },
+  {
+   "name": "Epitome Invocation",
+   "start": "2026-11-24 18:00:00",
+   "end": "2026-12-15 14:59:59",
+   "featured": [
+    "lightbearing_moonshard",
+    "golden_frostbound_oath"
+   ],
+   "featuredRare": [
+    "portable_power_saw",
+    "range_gauge",
+    "sacrificial_sword",
+    "favonius_lance",
+    "eye_of_perception"
+   ],
+   "version": "7.2"
+  },
+  {
+   "name": "Epitome Invocation",
+   "start": "2026-12-16 06:00:00",
+   "end": "2027-01-05 17:59:59",
+   "featured": [
+    "silverdawn",
+    "torrents_of_spring"
+   ],
+   "featuredRare": [
+    "breezeborne_refrain",
+    "lions_roar",
+    "rainslasher",
+    "favonius_lance",
+    "sacrificial_fragments"
+   ],
+   "timezoneDependent": true,
+   "version": "7.3"
   }
  ],
  "chronicled": [
@@ -3881,6 +4013,53 @@
    ],
    "timezoneDependent": true,
    "version": "6.7"
+  },
+  {
+   "name": "Names Forged Beneath Blazing Skies",
+   "start": "2026-11-24 18:00:00",
+   "end": "2026-12-15 14:59:59",
+   "featured": [
+    "varesa",
+    "chasca",
+    "xilonen",
+    "mualani",
+    "kinich",
+    "vivid_notions",
+    "astral_vultures_crimson_plumage",
+    "peak_patrol_song",
+    "surfs_up",
+    "fang_of_the_mountain_king"
+   ],
+   "featuredRare": [
+    "ifa",
+    "iansan",
+    "ororon",
+    "kachina",
+    "flower-wreathed_feathers",
+    "waveriding_whirl",
+    "mountain-bracing_bolt",
+    "fruitful_hook",
+    "sturdy_bone",
+    "rust",
+    "sacrificial_bow",
+    "the_stringless",
+    "favonius_warbow",
+    "eye_of_perception",
+    "sacrificial_fragments",
+    "the_widsith",
+    "favonius_codex",
+    "favonius_lance",
+    "dragons_bane",
+    "rainslasher",
+    "sacrificial_greatsword",
+    "the_bell",
+    "favonius_greatsword",
+    "lions_roar",
+    "sacrificial_sword",
+    "the_flute",
+    "favonius_sword"
+   ],
+   "version": "7.2"
   }
  ]
 }

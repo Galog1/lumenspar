@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-11T19:12:10+00:00",
+  "generated": "2026-12-17T21:13:36+00:00",
   "items": [
     {
       "key": "ATeaspoonOfTranscendence",
@@ -7,8 +7,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_CrystallineSword",
-      "inGO": true,
-      "id": 12516
+      "id": 12516,
+      "inGO": true
     },
     {
       "key": "AThousandBlazingSuns",
@@ -16,8 +16,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_RadianceSword",
-      "inGO": true,
-      "id": 12514
+      "id": 12514,
+      "inGO": true
     },
     {
       "key": "AThousandFloatingDreams",
@@ -25,8 +25,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Ayus",
-      "inGO": true,
-      "id": 14511
+      "id": 14511,
+      "inGO": true
     },
     {
       "key": "ATouchOfFrostInScorchingSummer",
@@ -34,8 +34,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Icecream",
-      "inGO": false,
-      "id": 380003
+      "id": 380003,
+      "inGO": false
     },
     {
       "key": "Absolution",
@@ -43,8 +43,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Estoc",
-      "inGO": true,
-      "id": 11515
+      "id": 11515,
+      "inGO": true
     },
     {
       "key": "Akuoumaru",
@@ -52,8 +52,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Maria",
-      "inGO": true,
-      "id": 12416
+      "id": 12416,
+      "inGO": true
     },
     {
       "key": "AlleyHunter",
@@ -61,8 +61,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Outlaw",
-      "inGO": true,
-      "id": 15410
+      "id": 15410,
+      "inGO": true
     },
     {
       "key": "AmenomaKageuchi",
@@ -70,8 +70,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Bakufu",
-      "inGO": true,
-      "id": 11414
+      "id": 11414,
+      "inGO": true
     },
     {
       "key": "AmosBow",
@@ -79,8 +79,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Amos",
-      "inGO": true,
-      "id": 15502
+      "id": 15502,
+      "inGO": true
     },
     {
       "key": "AngelosHeptades",
@@ -88,8 +88,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_FairyGarden",
-      "inGO": true,
-      "id": 14523
+      "id": 14523,
+      "inGO": true
     },
     {
       "key": "ApprenticesNotes",
@@ -97,8 +97,8 @@
       "rarity": 1,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Apprentice",
-      "inGO": true,
-      "id": 14101
+      "id": 14101,
+      "inGO": true
     },
     {
       "key": "AquaSimulacra",
@@ -106,8 +106,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Kirin",
-      "inGO": true,
-      "id": 15508
+      "id": 15508,
+      "inGO": true
     },
     {
       "key": "AquilaFavonia",
@@ -115,8 +115,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Falcon",
-      "inGO": true,
-      "id": 11501
+      "id": 11501,
+      "inGO": true
     },
     {
       "key": "ArdentStorm",
@@ -124,8 +124,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_MorphGravitas_Wind",
-      "inGO": false,
-      "id": 320001
+      "id": 320001,
+      "inGO": false
     },
     {
       "key": "ArdentStormSublimation",
@@ -133,8 +133,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_MorphGravitas_Great_Wind",
-      "inGO": false,
-      "id": 320002
+      "id": 320002,
+      "inGO": false
     },
     {
       "key": "AshGravenDrinkingHorn",
@@ -142,8 +142,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_ConchSprayer",
-      "inGO": true,
-      "id": 14427
+      "id": 14427,
+      "inGO": true
     },
     {
       "key": "AstralVulturesCrimsonPlumage",
@@ -151,8 +151,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Qoyllorsnova",
-      "inGO": true,
-      "id": 15514
+      "id": 15514,
+      "inGO": true
     },
     {
       "key": "AthameArtis",
@@ -160,8 +160,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Motsognir",
-      "inGO": true,
-      "id": 11518
+      "id": 11518,
+      "inGO": true
     },
     {
       "key": "Azurelight",
@@ -169,8 +169,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_OuterSword",
-      "inGO": true,
-      "id": 11517
+      "id": 11517,
+      "inGO": true
     },
     {
       "key": "BalladOfTheBoundlessBlue",
@@ -178,8 +178,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_DandelionPoem",
-      "inGO": true,
-      "id": 14426
+      "id": 14426,
+      "inGO": true
     },
     {
       "key": "BalladOfTheFjords",
@@ -187,8 +187,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Shanty",
-      "inGO": true,
-      "id": 13424
+      "id": 13424,
+      "inGO": true
     },
     {
       "key": "BeaconOfTheReedSea",
@@ -196,8 +196,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Deshret",
-      "inGO": true,
-      "id": 12511
+      "id": 12511,
+      "inGO": true
     },
     {
       "key": "BeginnersProtector",
@@ -205,8 +205,8 @@
       "rarity": 1,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Gewalt",
-      "inGO": true,
-      "id": 13101
+      "id": 13101,
+      "inGO": true
     },
     {
       "key": "BeyondTheChrysalis",
@@ -214,8 +214,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Samosvist",
-      "inGO": true,
-      "id": 11522
+      "id": 11522,
+      "inGO": true
     },
     {
       "key": "BlackTassel",
@@ -223,8 +223,8 @@
       "rarity": 3,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Noire",
-      "inGO": true,
-      "id": 13303
+      "id": 13303,
+      "inGO": true
     },
     {
       "key": "BlackcliffAgate",
@@ -232,8 +232,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Blackrock",
-      "inGO": true,
-      "id": 14408
+      "id": 14408,
+      "inGO": true
     },
     {
       "key": "BlackcliffLongsword",
@@ -241,8 +241,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Blackrock",
-      "inGO": true,
-      "id": 11408
+      "id": 11408,
+      "inGO": true
     },
     {
       "key": "BlackcliffPole",
@@ -250,8 +250,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Blackrock",
-      "inGO": true,
-      "id": 13404
+      "id": 13404,
+      "inGO": true
     },
     {
       "key": "BlackcliffSlasher",
@@ -259,8 +259,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Blackrock",
-      "inGO": true,
-      "id": 12408
+      "id": 12408,
+      "inGO": true
     },
     {
       "key": "BlackcliffWarbow",
@@ -268,8 +268,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Blackrock",
-      "inGO": true,
-      "id": 15408
+      "id": 15408,
+      "inGO": true
     },
     {
       "key": "BlackmarrowLantern",
@@ -277,8 +277,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Ilmarinen",
-      "inGO": true,
-      "id": 14433
+      "id": 14433,
+      "inGO": true
     },
     {
       "key": "BladeOfAtonement",
@@ -286,8 +286,17 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_GlintstoneClaymore",
-      "inGO": true,
-      "id": 12436
+      "id": 12436,
+      "inGO": true
+    },
+    {
+      "key": "BlazingLionfang",
+      "name": "Blazing Lionfang",
+      "rarity": 4,
+      "type": "claymore",
+      "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+      "id": 12438,
+      "inGO": false
     },
     {
       "key": "BloodsoakedRuins",
@@ -295,8 +304,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_TummaLyhty",
-      "inGO": true,
-      "id": 13516
+      "id": 13516,
+      "inGO": true
     },
     {
       "key": "BloodtaintedGreatsword",
@@ -304,8 +313,8 @@
       "rarity": 3,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Siegfry",
-      "inGO": true,
-      "id": 12302
+      "id": 12302,
+      "inGO": true
     },
     {
       "key": "BreezeborneRefrain",
@@ -313,8 +322,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Windtalker",
-      "inGO": true,
-      "id": 15437
+      "id": 15437,
+      "inGO": true
     },
     {
       "key": "CalamityOfEshu",
@@ -322,8 +331,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_SacrificialNgombe",
-      "inGO": true,
-      "id": 11432
+      "id": 11432,
+      "inGO": true
     },
     {
       "key": "CalamityQueller",
@@ -331,8 +340,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Santika",
-      "inGO": true,
-      "id": 13507
+      "id": 13507,
+      "inGO": true
     },
     {
       "key": "CashflowSupervision",
@@ -340,8 +349,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Wheatley",
-      "inGO": true,
-      "id": 14513
+      "id": 14513,
+      "inGO": true
     },
     {
       "key": "ChainBreaker",
@@ -349,8 +358,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Isikhulu",
-      "inGO": true,
-      "id": 15431
+      "id": 15431,
+      "inGO": true
     },
     {
       "key": "CinnabarSpindle",
@@ -358,8 +367,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Opus",
-      "inGO": true,
-      "id": 11415
+      "id": 11415,
+      "inGO": true
     },
     {
       "key": "ClashOfKings",
@@ -367,8 +376,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_SandMemoria",
-      "inGO": true,
-      "id": 14435
+      "id": 14435,
+      "inGO": true
     },
     {
       "key": "Cloudforged",
@@ -376,8 +385,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Ultimatum",
-      "inGO": true,
-      "id": 15426
+      "id": 15426,
+      "inGO": true
     },
     {
       "key": "CompoundBow",
@@ -385,8 +394,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Exotic",
-      "inGO": true,
-      "id": 15407
+      "id": 15407,
+      "inGO": true
     },
     {
       "key": "CoolSteel",
@@ -394,8 +403,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Steel",
-      "inGO": true,
-      "id": 11301
+      "id": 11301,
+      "inGO": true
     },
     {
       "key": "CovenantOfFrostAndSnow",
@@ -403,8 +412,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_GlintstoneBow",
-      "inGO": true,
-      "id": 15436
+      "id": 15436,
+      "inGO": true
     },
     {
       "key": "CranesEchoingCall",
@@ -412,8 +421,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MountainGale",
-      "inGO": true,
-      "id": 14515
+      "id": 14515,
+      "inGO": true
     },
     {
       "key": "CrescentPike",
@@ -421,8 +430,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Exotic",
-      "inGO": true,
-      "id": 13403
+      "id": 13403,
+      "inGO": true
     },
     {
       "key": "CrimsonMoonsSemblance",
@@ -430,8 +439,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_BloodMoon",
-      "inGO": true,
-      "id": 13512
+      "id": 13512,
+      "inGO": true
     },
     {
       "key": "DarkIronSword",
@@ -439,8 +448,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Darker",
-      "inGO": true,
-      "id": 11304
+      "id": 11304,
+      "inGO": true
     },
     {
       "key": "DawningFrost",
@@ -448,8 +457,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Ziedas",
-      "inGO": true,
-      "id": 14434
+      "id": 14434,
+      "inGO": true
     },
     {
       "key": "DawnstarOfShahar",
@@ -457,8 +466,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MorphShahar_Wind",
-      "inGO": false,
-      "id": 340003
+      "id": 340003,
+      "inGO": false
     },
     {
       "key": "DawnstarOfShaharSublimation",
@@ -466,8 +475,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MorphShahar_Great_Wind",
-      "inGO": false,
-      "id": 340004
+      "id": 340004,
+      "inGO": false
     },
     {
       "key": "Deathmatch",
@@ -475,8 +484,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Gladiator",
-      "inGO": true,
-      "id": 13405
+      "id": 13405,
+      "inGO": true
     },
     {
       "key": "DebateClub",
@@ -484,8 +493,8 @@
       "rarity": 3,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Reasoning",
-      "inGO": true,
-      "id": 12305
+      "id": 12305,
+      "inGO": true
     },
     {
       "key": "DialoguesOfTheDesertSages",
@@ -493,8 +502,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Caduceus",
-      "inGO": true,
-      "id": 13426
+      "id": 13426,
+      "inGO": true
     },
     {
       "key": "DisasterAndRemorse",
@@ -502,8 +511,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Carbine",
-      "inGO": true,
-      "id": 13517
+      "id": 13517,
+      "inGO": true
     },
     {
       "key": "DodocoTales",
@@ -511,8 +520,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Ludiharpastum",
-      "inGO": true,
-      "id": 14413
+      "id": 14413,
+      "inGO": true
     },
     {
       "key": "DragonsBane",
@@ -520,8 +529,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Stardust",
-      "inGO": true,
-      "id": 13401
+      "id": 13401,
+      "inGO": true
     },
     {
       "key": "DragonspineSpear",
@@ -529,8 +538,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Everfrost",
-      "inGO": true,
-      "id": 13409
+      "id": 13409,
+      "inGO": true
     },
     {
       "key": "DullBlade",
@@ -538,8 +547,8 @@
       "rarity": 1,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Blunt",
-      "inGO": true,
-      "id": 11101
+      "id": 11101,
+      "inGO": true
     },
     {
       "key": "EarthShaker",
@@ -547,8 +556,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Isikhulu",
-      "inGO": true,
-      "id": 12431
+      "id": 12431,
+      "inGO": true
     },
     {
       "key": "EchoesOfTheHeart",
@@ -556,8 +565,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_GlintstoneCatalyst",
-      "inGO": true,
-      "id": 14436
+      "id": 14436,
+      "inGO": true
     },
     {
       "key": "ElegyForTheEnd",
@@ -565,8 +574,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Widsith",
-      "inGO": true,
-      "id": 15503
+      "id": 15503,
+      "inGO": true
     },
     {
       "key": "Emberwell",
@@ -574,8 +583,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_GlintstoneSword",
-      "inGO": true,
-      "id": 11436
+      "id": 11436,
+      "inGO": true
     },
     {
       "key": "EmeraldOrb",
@@ -583,8 +592,8 @@
       "rarity": 3,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Jade",
-      "inGO": true,
-      "id": 14304
+      "id": 14304,
+      "inGO": true
     },
     {
       "key": "EndOfTheLine",
@@ -592,8 +601,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Fin",
-      "inGO": true,
-      "id": 15418
+      "id": 15418,
+      "inGO": true
     },
     {
       "key": "EngulfingLightning",
@@ -601,8 +610,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Narukami",
-      "inGO": true,
-      "id": 13509
+      "id": 13509,
+      "inGO": true
     },
     {
       "key": "EtherlightSpindlelute",
@@ -610,8 +619,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_SeeliesLute",
-      "inGO": true,
-      "id": 14432
+      "id": 14432,
+      "inGO": true
     },
     {
       "key": "EverlastingMoonglow",
@@ -619,8 +628,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Kaleido",
-      "inGO": true,
-      "id": 14506
+      "id": 14506,
+      "inGO": true
     },
     {
       "key": "ExaiphanesBlade",
@@ -628,8 +637,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya",
-      "inGO": true,
-      "id": 390003
+      "id": 390003,
+      "inGO": true
     },
     {
       "key": "ExaiphanesBlade",
@@ -637,8 +646,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya01",
-      "inGO": true,
-      "id": 390003
+      "id": 390003,
+      "inGO": true
     },
     {
       "key": "ExaiphanesBlade",
@@ -646,8 +655,17 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya02",
-      "inGO": true,
-      "id": 390003
+      "id": 390003,
+      "inGO": true
+    },
+    {
+      "key": "ExaiphanesBlade",
+      "name": "Exaiphanes Blade",
+      "rarity": 5,
+      "type": "sword",
+      "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya",
+      "id": 11521,
+      "inGO": true
     },
     {
       "key": "EyeOfPerception",
@@ -655,8 +673,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Truelens",
-      "inGO": true,
-      "id": 14409
+      "id": 14409,
+      "inGO": true
     },
     {
       "key": "FadingTwilight",
@@ -664,8 +682,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Fallensun",
-      "inGO": true,
-      "id": 15411
+      "id": 15411,
+      "inGO": true
     },
     {
       "key": "FangOfTheMountainKing",
@@ -673,8 +691,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_EmeraldSword",
-      "inGO": true,
-      "id": 12513
+      "id": 12513,
+      "inGO": true
     },
     {
       "key": "FavoniusCodex",
@@ -682,8 +700,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Zephyrus",
-      "inGO": true,
-      "id": 14401
+      "id": 14401,
+      "inGO": true
     },
     {
       "key": "FavoniusGreatsword",
@@ -691,8 +709,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Zephyrus",
-      "inGO": true,
-      "id": 12401
+      "id": 12401,
+      "inGO": true
     },
     {
       "key": "FavoniusLance",
@@ -700,8 +718,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Zephyrus",
-      "inGO": true,
-      "id": 13407
+      "id": 13407,
+      "inGO": true
     },
     {
       "key": "FavoniusSword",
@@ -709,8 +727,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Zephyrus",
-      "inGO": true,
-      "id": 11401
+      "id": 11401,
+      "inGO": true
     },
     {
       "key": "FavoniusWarbow",
@@ -718,8 +736,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Zephyrus",
-      "inGO": true,
-      "id": 15401
+      "id": 15401,
+      "inGO": true
     },
     {
       "key": "FerrousShadow",
@@ -727,8 +745,8 @@
       "rarity": 3,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Glaive",
-      "inGO": true,
-      "id": 12301
+      "id": 12301,
+      "inGO": true
     },
     {
       "key": "FesteringDesire",
@@ -736,8 +754,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Magnum",
-      "inGO": true,
-      "id": 11413
+      "id": 11413,
+      "inGO": true
     },
     {
       "key": "FilletBlade",
@@ -745,8 +763,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Sashimi",
-      "inGO": true,
-      "id": 11305
+      "id": 11305,
+      "inGO": true
     },
     {
       "key": "FinaleOfTheDeep",
@@ -754,8 +772,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Vorpal",
-      "inGO": true,
-      "id": 11425
+      "id": 11425,
+      "inGO": true
     },
     {
       "key": "FlameForgedInsight",
@@ -763,8 +781,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Polilith",
-      "inGO": true,
-      "id": 12432
+      "id": 12432,
+      "inGO": true
     },
     {
       "key": "FleuveCendreFerryman",
@@ -772,8 +790,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Machination",
-      "inGO": true,
-      "id": 11426
+      "id": 11426,
+      "inGO": true
     },
     {
       "key": "FlowerWreathedFeathers",
@@ -781,8 +799,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Umpakati",
-      "inGO": true,
-      "id": 15430
+      "id": 15430,
+      "inGO": true
     },
     {
       "key": "FlowingPurity",
@@ -790,8 +808,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Vorpal",
-      "inGO": true,
-      "id": 14425
+      "id": 14425,
+      "inGO": true
     },
     {
       "key": "FluteOfEzpitzal",
@@ -799,8 +817,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Isikhulu",
-      "inGO": true,
-      "id": 11431
+      "id": 11431,
+      "inGO": true
     },
     {
       "key": "FootprintOfTheRainbow",
@@ -808,8 +826,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Isikhulu",
-      "inGO": true,
-      "id": 13431
+      "id": 13431,
+      "inGO": true
     },
     {
       "key": "ForestRegalia",
@@ -817,8 +835,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Arakalari",
-      "inGO": true,
-      "id": 12417
+      "id": 12417,
+      "inGO": true
     },
     {
       "key": "ForgedByTheGoldenMelody",
@@ -826,8 +844,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_EscapeWheel",
-      "inGO": true,
-      "id": 12435
+      "id": 12435,
+      "inGO": true
     },
     {
       "key": "FracturedHalo",
@@ -835,8 +853,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Perdix",
-      "inGO": true,
-      "id": 13515
+      "id": 13515,
+      "inGO": true
     },
     {
       "key": "FreedomSworn",
@@ -844,8 +862,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Widsith",
-      "inGO": true,
-      "id": 11503
+      "id": 11503,
+      "inGO": true
     },
     {
       "key": "Frostbearer",
@@ -853,8 +871,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Everfrost",
-      "inGO": true,
-      "id": 14412
+      "id": 14412,
+      "inGO": true
     },
     {
       "key": "Frostbreath",
@@ -862,8 +880,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_FaesCrystalle",
-      "inGO": true,
-      "id": 13435
+      "id": 13435,
+      "inGO": true
     },
     {
       "key": "FruitOfFulfillment",
@@ -871,8 +889,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Arakalari",
-      "inGO": true,
-      "id": 14417
+      "id": 14417,
+      "inGO": true
     },
     {
       "key": "FruitfulHook",
@@ -880,8 +898,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Umpakati",
-      "inGO": true,
-      "id": 12430
+      "id": 12430,
+      "inGO": true
     },
     {
       "key": "GestOfTheMightyWolf",
@@ -889,8 +907,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_EnsisAquilonis",
-      "inGO": true,
-      "id": 12515
+      "id": 12515,
+      "inGO": true
     },
     {
       "key": "GoldenBoughOfNemorensis",
@@ -898,8 +916,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_MorphNemorensis_Wind",
-      "inGO": false,
-      "id": 310003
+      "id": 310003,
+      "inGO": false
     },
     {
       "key": "GoldenBoughOfNemorensisSublimation",
@@ -907,8 +925,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_MorphNemorensis_Great_Wind",
-      "inGO": false,
-      "id": 310004
+      "id": 310004,
+      "inGO": false
     },
     {
       "key": "GoldenFrostboundOath",
@@ -916,8 +934,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Alkonost",
-      "inGO": true,
-      "id": 15516
+      "id": 15516,
+      "inGO": true
     },
     {
       "key": "HakushinRing",
@@ -925,8 +943,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Bakufu",
-      "inGO": true,
-      "id": 14414
+      "id": 14414,
+      "inGO": true
     },
     {
       "key": "Halberd",
@@ -934,8 +952,8 @@
       "rarity": 3,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Halberd",
-      "inGO": true,
-      "id": 13302
+      "id": 13302,
+      "inGO": true
     },
     {
       "key": "HallowedFetters",
@@ -943,8 +961,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MorphIlia_Wind",
-      "inGO": false,
-      "id": 340001
+      "id": 340001,
+      "inGO": false
     },
     {
       "key": "HallowedFettersSublimation",
@@ -952,8 +970,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MorphIlia_Great_Wind",
-      "inGO": false,
-      "id": 340002
+      "id": 340002,
+      "inGO": false
     },
     {
       "key": "Hamayumi",
@@ -961,8 +979,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Bakufu",
-      "inGO": true,
-      "id": 15414
+      "id": 15414,
+      "inGO": true
     },
     {
       "key": "HaranGeppakuFutsu",
@@ -970,8 +988,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Amenoma",
-      "inGO": true,
-      "id": 11510
+      "id": 11510,
+      "inGO": true
     },
     {
       "key": "HarbingerOfDawn",
@@ -979,8 +997,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Dawn",
-      "inGO": true,
-      "id": 11302
+      "id": 11302,
+      "inGO": true
     },
     {
       "key": "HereticsMoltenBlade",
@@ -988,8 +1006,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_SerpentTooth",
-      "inGO": true,
-      "id": 11435
+      "id": 11435,
+      "inGO": true
     },
     {
       "key": "HuntersBow",
@@ -997,8 +1015,8 @@
       "rarity": 1,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Hunters",
-      "inGO": true,
-      "id": 15101
+      "id": 15101,
+      "inGO": true
     },
     {
       "key": "HuntersPath",
@@ -1006,8 +1024,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Ayus",
-      "inGO": true,
-      "id": 15511
+      "id": 15511,
+      "inGO": true
     },
     {
       "key": "HymnOfTheMaelstrom",
@@ -1015,8 +1033,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Bludnye",
-      "inGO": true,
-      "id": 14524
+      "id": 14524,
+      "inGO": true
     },
     {
       "key": "IbisPiercer",
@@ -1024,8 +1042,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Ibis",
-      "inGO": true,
-      "id": 15419
+      "id": 15419,
+      "inGO": true
     },
     {
       "key": "IronPoint",
@@ -1033,8 +1051,8 @@
       "rarity": 2,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Rod",
-      "inGO": true,
-      "id": 13201
+      "id": 13201,
+      "inGO": true
     },
     {
       "key": "IronSting",
@@ -1042,8 +1060,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Exotic",
-      "inGO": true,
-      "id": 11407
+      "id": 11407,
+      "inGO": true
     },
     {
       "key": "JadeVista",
@@ -1051,8 +1069,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_ShatteredMirror",
-      "inGO": true,
-      "id": 15435
+      "id": 15435,
+      "inGO": true
     },
     {
       "key": "JadefallsSplendor",
@@ -1060,8 +1078,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Morax",
-      "inGO": true,
-      "id": 14505
+      "id": 14505,
+      "inGO": true
     },
     {
       "key": "KagotsurubeIsshin",
@@ -1069,8 +1087,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Youtou",
-      "inGO": true,
-      "id": 11416
+      "id": 11416,
+      "inGO": true
     },
     {
       "key": "KagurasVerity",
@@ -1078,8 +1096,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Narukami",
-      "inGO": true,
-      "id": 14509
+      "id": 14509,
+      "inGO": true
     },
     {
       "key": "KatsuragikiriNagamasa",
@@ -1087,8 +1105,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Bakufu",
-      "inGO": true,
-      "id": 12414
+      "id": 12414,
+      "inGO": true
     },
     {
       "key": "KeyOfKhajNisut",
@@ -1096,8 +1114,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Deshret",
-      "inGO": true,
-      "id": 11511
+      "id": 11511,
+      "inGO": true
     },
     {
       "key": "KingsSquire",
@@ -1105,8 +1123,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Arakalari",
-      "inGO": true,
-      "id": 15417
+      "id": 15417,
+      "inGO": true
     },
     {
       "key": "KitainCrossSpear",
@@ -1114,8 +1132,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Bakufu",
-      "inGO": true,
-      "id": 13414
+      "id": 13414,
+      "inGO": true
     },
     {
       "key": "LightOfFoliarIncision",
@@ -1123,8 +1141,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Ayus",
-      "inGO": true,
-      "id": 11512
+      "id": 11512,
+      "inGO": true
     },
     {
       "key": "LightbearingMoonshard",
@@ -1132,8 +1150,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_SilverwareSaw",
-      "inGO": true,
-      "id": 11519
+      "id": 11519,
+      "inGO": true
     },
     {
       "key": "LionsRoar",
@@ -1141,8 +1159,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Rockkiller",
-      "inGO": true,
-      "id": 11405
+      "id": 11405,
+      "inGO": true
     },
     {
       "key": "LithicBlade",
@@ -1150,8 +1168,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Lapis",
-      "inGO": true,
-      "id": 12410
+      "id": 12410,
+      "inGO": true
     },
     {
       "key": "LithicSpear",
@@ -1159,8 +1177,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Lapis",
-      "inGO": true,
-      "id": 13406
+      "id": 13406,
+      "inGO": true
     },
     {
       "key": "LostPrayerToTheSacredWinds",
@@ -1168,8 +1186,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Fourwinds",
-      "inGO": true,
-      "id": 14502
+      "id": 14502,
+      "inGO": true
     },
     {
       "key": "LumidouceElegy",
@@ -1177,8 +1195,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Muguet",
-      "inGO": true,
-      "id": 13513
+      "id": 13513,
+      "inGO": true
     },
     {
       "key": "LuxuriousSeaLord",
@@ -1186,8 +1204,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_MillenniaTuna",
-      "inGO": true,
-      "id": 12412
+      "id": 12412,
+      "inGO": true
     },
     {
       "key": "MagicGuide",
@@ -1195,8 +1213,8 @@
       "rarity": 3,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Intro",
-      "inGO": true,
-      "id": 14301
+      "id": 14301,
+      "inGO": true
     },
     {
       "key": "MailedFlower",
@@ -1204,8 +1222,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Fleurfair",
-      "inGO": true,
-      "id": 12418
+      "id": 12418,
+      "inGO": true
     },
     {
       "key": "MakhairaAquamarine",
@@ -1213,8 +1231,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Pleroma",
-      "inGO": true,
-      "id": 12415
+      "id": 12415,
+      "inGO": true
     },
     {
       "key": "MappaMare",
@@ -1222,8 +1240,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Exotic",
-      "inGO": true,
-      "id": 14407
+      "id": 14407,
+      "inGO": true
     },
     {
       "key": "MasterKey",
@@ -1231,8 +1249,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Ilmarinen",
-      "inGO": true,
-      "id": 12433
+      "id": 12433,
+      "inGO": true
     },
     {
       "key": "MemoryOfDust",
@@ -1240,8 +1258,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Kunwu",
-      "inGO": true,
-      "id": 14504
+      "id": 14504,
+      "inGO": true
     },
     {
       "key": "Messenger",
@@ -1249,8 +1267,8 @@
       "rarity": 3,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Msg",
-      "inGO": true,
-      "id": 15305
+      "id": 15305,
+      "inGO": true
     },
     {
       "key": "MissiveWindspear",
@@ -1258,8 +1276,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Windvane",
-      "inGO": true,
-      "id": 13419
+      "id": 13419,
+      "inGO": true
     },
     {
       "key": "MistsplitterReforged",
@@ -1267,8 +1285,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Narukami",
-      "inGO": true,
-      "id": 11509
+      "id": 11509,
+      "inGO": true
     },
     {
       "key": "MitternachtsWaltz",
@@ -1276,8 +1294,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Nachtblind",
-      "inGO": true,
-      "id": 15412
+      "id": 15412,
+      "inGO": true
     },
     {
       "key": "Moonpiercer",
@@ -1285,8 +1303,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Arakalari",
-      "inGO": true,
-      "id": 13417
+      "id": 13417,
+      "inGO": true
     },
     {
       "key": "MoonweaversDawn",
@@ -1294,8 +1312,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Miekka",
-      "inGO": true,
-      "id": 11434
+      "id": 11434,
+      "inGO": true
     },
     {
       "key": "MountainBracingBolt",
@@ -1303,8 +1321,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Umpakati",
-      "inGO": true,
-      "id": 13430
+      "id": 13430,
+      "inGO": true
     },
     {
       "key": "MouunsMoon",
@@ -1312,8 +1330,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Maria",
-      "inGO": true,
-      "id": 15416
+      "id": 15416,
+      "inGO": true
     },
     {
       "key": "NewBough",
@@ -1321,8 +1339,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_SpikedStake",
-      "inGO": true,
-      "id": 11437
+      "id": 11437,
+      "inGO": true
     },
     {
       "key": "NightweaversLookingGlass",
@@ -1330,8 +1348,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MenulisRing",
-      "inGO": true,
-      "id": 14520
+      "id": 14520,
+      "inGO": true
     },
     {
       "key": "NocturnesCurtainCall",
@@ -1339,8 +1357,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Brisingamen",
-      "inGO": true,
-      "id": 14522
+      "id": 14522,
+      "inGO": true
     },
     {
       "key": "OathswornEye",
@@ -1348,8 +1366,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Jyanome",
-      "inGO": true,
-      "id": 14415
+      "id": 14415,
+      "inGO": true
     },
     {
       "key": "OldMercsPal",
@@ -1357,8 +1375,8 @@
       "rarity": 2,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Oyaji",
-      "inGO": true,
-      "id": 12201
+      "id": 12201,
+      "inGO": true
     },
     {
       "key": "OtherworldlyStory",
@@ -1366,8 +1384,8 @@
       "rarity": 3,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Lightnov",
-      "inGO": true,
-      "id": 14303
+      "id": 14303,
+      "inGO": true
     },
     {
       "key": "PeakPatrolSong",
@@ -1375,8 +1393,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_XochitlsTube",
-      "inGO": true,
-      "id": 11516
+      "id": 11516,
+      "inGO": true
     },
     {
       "key": "PhantasmalGiftStarOmen",
@@ -1384,8 +1402,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Kristall",
-      "inGO": false,
-      "id": 380001
+      "id": 380001,
+      "inGO": false
     },
     {
       "key": "PocketGrimoire",
@@ -1393,8 +1411,8 @@
       "rarity": 2,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Pocket",
-      "inGO": true,
-      "id": 14201
+      "id": 14201,
+      "inGO": true
     },
     {
       "key": "PolarStar",
@@ -1402,8 +1420,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Worldbane",
-      "inGO": true,
-      "id": 15507
+      "id": 15507,
+      "inGO": true
     },
     {
       "key": "PortablePowerSaw",
@@ -1411,8 +1429,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Mechanic",
-      "inGO": true,
-      "id": 12427
+      "id": 12427,
+      "inGO": true
     },
     {
       "key": "Predator",
@@ -1420,8 +1438,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Predator",
-      "inGO": true,
-      "id": 15415
+      "id": 15415,
+      "inGO": true
     },
     {
       "key": "PrimordialJadeCutter",
@@ -1429,8 +1447,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Morax",
-      "inGO": true,
-      "id": 11505
+      "id": 11505,
+      "inGO": true
     },
     {
       "key": "PrimordialJadeWingedSpear",
@@ -1438,8 +1456,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Morax",
-      "inGO": true,
-      "id": 13505
+      "id": 13505,
+      "inGO": true
     },
     {
       "key": "ProspectorsDrill",
@@ -1447,8 +1465,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Mechanic",
-      "inGO": true,
-      "id": 13427
+      "id": 13427,
+      "inGO": true
     },
     {
       "key": "ProspectorsShovel",
@@ -1456,8 +1474,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Ilmarinen",
-      "inGO": true,
-      "id": 13433
+      "id": 13433,
+      "inGO": true
     },
     {
       "key": "PrototypeAmber",
@@ -1465,8 +1483,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Proto",
-      "inGO": true,
-      "id": 14406
+      "id": 14406,
+      "inGO": true
     },
     {
       "key": "PrototypeArchaic",
@@ -1474,8 +1492,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Proto",
-      "inGO": true,
-      "id": 12406
+      "id": 12406,
+      "inGO": true
     },
     {
       "key": "PrototypeCrescent",
@@ -1483,8 +1501,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Proto",
-      "inGO": true,
-      "id": 15406
+      "id": 15406,
+      "inGO": true
     },
     {
       "key": "PrototypeRancour",
@@ -1492,8 +1510,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Proto",
-      "inGO": true,
-      "id": 11406
+      "id": 11406,
+      "inGO": true
     },
     {
       "key": "PrototypeStarglitter",
@@ -1501,8 +1519,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Proto",
-      "inGO": true,
-      "id": 13402
+      "id": 13402,
+      "inGO": true
     },
     {
       "key": "QuantumCatalyst",
@@ -1516,8 +1534,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_ElegguaBow",
-      "inGO": true,
-      "id": 15434
+      "id": 15434,
+      "inGO": true
     },
     {
       "key": "Rainslasher",
@@ -1525,8 +1543,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Perdue",
-      "inGO": true,
-      "id": 12405
+      "id": 12405,
+      "inGO": true
     },
     {
       "key": "RangeGauge",
@@ -1534,8 +1552,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Mechanic",
-      "inGO": true,
-      "id": 15427
+      "id": 15427,
+      "inGO": true
     },
     {
       "key": "RavenBow",
@@ -1543,8 +1561,8 @@
       "rarity": 3,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Crowfeather",
-      "inGO": true,
-      "id": 15301
+      "id": 15301,
+      "inGO": true
     },
     {
       "key": "RecurveBow",
@@ -1552,8 +1570,8 @@
       "rarity": 3,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Curve",
-      "inGO": true,
-      "id": 15303
+      "id": 15303,
+      "inGO": true
     },
     {
       "key": "RedhornStonethresher",
@@ -1561,8 +1579,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Itadorimaru",
-      "inGO": true,
-      "id": 12510
+      "id": 12510,
+      "inGO": true
     },
     {
       "key": "ReliquaryOfTruth",
@@ -1570,8 +1588,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Sistrum",
-      "inGO": true,
-      "id": 14521
+      "id": 14521,
+      "inGO": true
     },
     {
       "key": "RightfulReward",
@@ -1579,8 +1597,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Vorpal",
-      "inGO": true,
-      "id": 13425
+      "id": 13425,
+      "inGO": true
     },
     {
       "key": "RingOfYaxche",
@@ -1588,8 +1606,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Isikhulu",
-      "inGO": true,
-      "id": 14431
+      "id": 14431,
+      "inGO": true
     },
     {
       "key": "RoyalBow",
@@ -1597,8 +1615,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Theocrat",
-      "inGO": true,
-      "id": 15404
+      "id": 15404,
+      "inGO": true
     },
     {
       "key": "RoyalGreatsword",
@@ -1606,8 +1624,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Theocrat",
-      "inGO": true,
-      "id": 12404
+      "id": 12404,
+      "inGO": true
     },
     {
       "key": "RoyalGrimoire",
@@ -1615,8 +1633,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Theocrat",
-      "inGO": true,
-      "id": 14404
+      "id": 14404,
+      "inGO": true
     },
     {
       "key": "RoyalLongsword",
@@ -1624,8 +1642,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Theocrat",
-      "inGO": true,
-      "id": 11404
+      "id": 11404,
+      "inGO": true
     },
     {
       "key": "RoyalSpear",
@@ -1633,8 +1651,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Theocrat",
-      "inGO": true,
-      "id": 13408
+      "id": 13408,
+      "inGO": true
     },
     {
       "key": "Rust",
@@ -1642,8 +1660,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Recluse",
-      "inGO": true,
-      "id": 15405
+      "id": 15405,
+      "inGO": true
     },
     {
       "key": "SacrificersStaff",
@@ -1651,8 +1669,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Krivule",
-      "inGO": true,
-      "id": 13434
+      "id": 13434,
+      "inGO": true
     },
     {
       "key": "SacrificialBow",
@@ -1660,8 +1678,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Fossil",
-      "inGO": true,
-      "id": 15403
+      "id": 15403,
+      "inGO": true
     },
     {
       "key": "SacrificialFragments",
@@ -1669,8 +1687,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Fossil",
-      "inGO": true,
-      "id": 14403
+      "id": 14403,
+      "inGO": true
     },
     {
       "key": "SacrificialGreatsword",
@@ -1678,8 +1696,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Fossil",
-      "inGO": true,
-      "id": 12403
+      "id": 12403,
+      "inGO": true
     },
     {
       "key": "SacrificialJade",
@@ -1687,8 +1705,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Yue",
-      "inGO": true,
-      "id": 14424
+      "id": 14424,
+      "inGO": true
     },
     {
       "key": "SacrificialSword",
@@ -1696,8 +1714,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Fossil",
-      "inGO": true,
-      "id": 11403
+      "id": 11403,
+      "inGO": true
     },
     {
       "key": "SapwoodBlade",
@@ -1705,8 +1723,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Arakalari",
-      "inGO": true,
-      "id": 11417
+      "id": 11417,
+      "inGO": true
     },
     {
       "key": "ScionOfTheBlazingSun",
@@ -1714,8 +1732,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Gurabad",
-      "inGO": true,
-      "id": 15424
+      "id": 15424,
+      "inGO": true
     },
     {
       "key": "SeasonedHuntersBow",
@@ -1723,8 +1741,8 @@
       "rarity": 2,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Old",
-      "inGO": true,
-      "id": 15201
+      "id": 15201,
+      "inGO": true
     },
     {
       "key": "SequenceOfSolitude",
@@ -1732,8 +1750,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Stinger",
-      "inGO": true,
-      "id": 15432
+      "id": 15432,
+      "inGO": true
     },
     {
       "key": "SerenitysCall",
@@ -1741,8 +1759,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Ilmarinen",
-      "inGO": true,
-      "id": 11433
+      "id": 11433,
+      "inGO": true
     },
     {
       "key": "SerpentDevourer",
@@ -1750,8 +1768,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_MorphVinces_Wind",
-      "inGO": false,
-      "id": 310001
+      "id": 310001,
+      "inGO": false
     },
     {
       "key": "SerpentDevourerSublimation",
@@ -1759,8 +1777,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_MorphVinces_Great_Wind",
-      "inGO": false,
-      "id": 310002
+      "id": 310002,
+      "inGO": false
     },
     {
       "key": "SerpentSpine",
@@ -1768,8 +1786,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Kione",
-      "inGO": true,
-      "id": 12409
+      "id": 12409,
+      "inGO": true
     },
     {
       "key": "SharpshootersOath",
@@ -1777,8 +1795,8 @@
       "rarity": 3,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Arjuna",
-      "inGO": true,
-      "id": 15302
+      "id": 15302,
+      "inGO": true
     },
     {
       "key": "ShatteredMoon",
@@ -1786,8 +1804,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_MorphSpinifer_Wind",
-      "inGO": false,
-      "id": 330001
+      "id": 330001,
+      "inGO": false
     },
     {
       "key": "ShatteredMoonSublimation",
@@ -1795,8 +1813,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_MorphSpinifer_Great_Wind",
-      "inGO": false,
-      "id": 330002
+      "id": 330002,
+      "inGO": false
     },
     {
       "key": "SilverLight",
@@ -1804,8 +1822,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Fajian",
-      "inGO": true,
-      "id": 11438
+      "id": 11438,
+      "inGO": true
     },
     {
       "key": "SilverRadianceOfGradlon",
@@ -1813,8 +1831,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_MorphGradlon_Wind",
-      "inGO": false,
-      "id": 320003
+      "id": 320003,
+      "inGO": false
     },
     {
       "key": "SilverRadianceOfGradlonSublimation",
@@ -1822,8 +1840,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_MorphGradlon_Great_Wind",
-      "inGO": false,
-      "id": 320004
+      "id": 320004,
+      "inGO": false
     },
     {
       "key": "SilverSword",
@@ -1831,8 +1849,17 @@
       "rarity": 2,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Silver",
-      "inGO": true,
-      "id": 11201
+      "id": 11201,
+      "inGO": true
+    },
+    {
+      "key": "Silverdawn",
+      "name": "Silverdawn",
+      "rarity": 5,
+      "type": "bow",
+      "icon": "UI_EquipIcon_Bow_Ullr",
+      "id": 15517,
+      "inGO": false
     },
     {
       "key": "SilvershowerHeartstrings",
@@ -1840,8 +1867,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Arcdange",
-      "inGO": true,
-      "id": 15513
+      "id": 15513,
+      "inGO": true
     },
     {
       "key": "SkyriderGreatsword",
@@ -1849,8 +1876,8 @@
       "rarity": 3,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Mitsurugi",
-      "inGO": true,
-      "id": 12306
+      "id": 12306,
+      "inGO": true
     },
     {
       "key": "SkyriderSword",
@@ -1858,8 +1885,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Mitsurugi",
-      "inGO": true,
-      "id": 11306
+      "id": 11306,
+      "inGO": true
     },
     {
       "key": "SkywardAtlas",
@@ -1867,8 +1894,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Dvalin",
-      "inGO": true,
-      "id": 14501
+      "id": 14501,
+      "inGO": true
     },
     {
       "key": "SkywardBlade",
@@ -1876,8 +1903,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Dvalin",
-      "inGO": true,
-      "id": 11502
+      "id": 11502,
+      "inGO": true
     },
     {
       "key": "SkywardHarp",
@@ -1885,8 +1912,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Dvalin",
-      "inGO": true,
-      "id": 15501
+      "id": 15501,
+      "inGO": true
     },
     {
       "key": "SkywardPride",
@@ -1894,8 +1921,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Dvalin",
-      "inGO": true,
-      "id": 12501
+      "id": 12501,
+      "inGO": true
     },
     {
       "key": "SkywardSpine",
@@ -1903,8 +1930,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Dvalin",
-      "inGO": true,
-      "id": 13502
+      "id": 13502,
+      "inGO": true
     },
     {
       "key": "Slingshot",
@@ -1912,8 +1939,8 @@
       "rarity": 3,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Sling",
-      "inGO": true,
-      "id": 15304
+      "id": 15304,
+      "inGO": true
     },
     {
       "key": "SnareHook",
@@ -1921,8 +1948,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Ilmarinen",
-      "inGO": true,
-      "id": 15433
+      "id": 15433,
+      "inGO": true
     },
     {
       "key": "SnowTombedStarsilver",
@@ -1930,8 +1957,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Dragonfell",
-      "inGO": true,
-      "id": 12411
+      "id": 12411,
+      "inGO": true
     },
     {
       "key": "SolarPearl",
@@ -1939,8 +1966,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Resurrection",
-      "inGO": true,
-      "id": 14405
+      "id": 14405,
+      "inGO": true
     },
     {
       "key": "SongOfBrokenPines",
@@ -1948,8 +1975,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Widsith",
-      "inGO": true,
-      "id": 12503
+      "id": 12503,
+      "inGO": true
     },
     {
       "key": "SongOfStillness",
@@ -1957,8 +1984,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Vorpal",
-      "inGO": true,
-      "id": 15425
+      "id": 15425,
+      "inGO": true
     },
     {
       "key": "SongOfTheVigil",
@@ -1966,8 +1993,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_GlintstonePolearm",
-      "inGO": true,
-      "id": 13436
+      "id": 13436,
+      "inGO": true
     },
     {
       "key": "SplendorOfTranquilWaters",
@@ -1975,8 +2002,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Regalis",
-      "inGO": true,
-      "id": 11513
+      "id": 11513,
+      "inGO": true
     },
     {
       "key": "StaffOfHoma",
@@ -1984,8 +2011,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Homa",
-      "inGO": true,
-      "id": 13501
+      "id": 13501,
+      "inGO": true
     },
     {
       "key": "StaffOfTheScarletSands",
@@ -1993,8 +2020,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Deshret",
-      "inGO": true,
-      "id": 13511
+      "id": 13511,
+      "inGO": true
     },
     {
       "key": "StarcallersWatch",
@@ -2002,8 +2029,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Figurines",
-      "inGO": true,
-      "id": 14517
+      "id": 14517,
+      "inGO": true
     },
     {
       "key": "StarlightOfFylkir",
@@ -2011,8 +2038,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_MorphFylkir_Wind",
-      "inGO": false,
-      "id": 330003
+      "id": 330003,
+      "inGO": false
     },
     {
       "key": "StarlightOfFylkirSublimation",
@@ -2020,8 +2047,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_MorphFylkir_Great_Wind",
-      "inGO": false,
-      "id": 330004
+      "id": 330004,
+      "inGO": false
     },
     {
       "key": "Starpiercer",
@@ -2029,8 +2056,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_MorphChrod_Wind",
-      "inGO": false,
-      "id": 350001
+      "id": 350001,
+      "inGO": false
     },
     {
       "key": "StarpiercerSublimation",
@@ -2038,8 +2065,17 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_MorphChrod_Great_Wind",
-      "inGO": false,
-      "id": 350002
+      "id": 350002,
+      "inGO": false
+    },
+    {
+      "key": "StarsealedEdict",
+      "name": "Starsealed Edict",
+      "rarity": 5,
+      "type": "catalyst",
+      "icon": "UI_EquipIcon_Catalyst_Chernaya",
+      "id": 14525,
+      "inGO": true
     },
     {
       "key": "SturdyBone",
@@ -2047,8 +2083,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Umpakati",
-      "inGO": true,
-      "id": 11430
+      "id": 11430,
+      "inGO": true
     },
     {
       "key": "SummitShaper",
@@ -2056,8 +2092,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Kunwu",
-      "inGO": true,
-      "id": 11504
+      "id": 11504,
+      "inGO": true
     },
     {
       "key": "SunnyMorningSleepIn",
@@ -2065,8 +2101,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_SakuraFan",
-      "inGO": true,
-      "id": 14518
+      "id": 14518,
+      "inGO": true
     },
     {
       "key": "SuperAwesomeMagicKey",
@@ -2074,8 +2110,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_LoliFriend",
-      "inGO": false,
-      "id": 380002
+      "id": 380002,
+      "inGO": false
     },
     {
       "key": "SurfsUp",
@@ -2083,8 +2119,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_MechaPufferfish",
-      "inGO": true,
-      "id": 14516
+      "id": 14516,
+      "inGO": true
     },
     {
       "key": "SwordOfDescension",
@@ -2092,8 +2128,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Psalmus",
-      "inGO": true,
-      "id": 11412
+      "id": 11412,
+      "inGO": true
     },
     {
       "key": "SwordOfNarzissenkreuz",
@@ -2101,8 +2137,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Purewill",
-      "inGO": true,
-      "id": 11428
+      "id": 11428,
+      "inGO": true
     },
     {
       "key": "SymphonistOfScents",
@@ -2110,8 +2146,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Trident",
-      "inGO": true,
-      "id": 13514
+      "id": 13514,
+      "inGO": true
     },
     {
       "key": "TalkingStick",
@@ -2119,8 +2155,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_BeastTamer",
-      "inGO": true,
-      "id": 12424
+      "id": 12424,
+      "inGO": true
     },
     {
       "key": "TamayurateiNoOhanashi",
@@ -2128,8 +2164,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Aoandon",
-      "inGO": true,
-      "id": 13432
+      "id": 13432,
+      "inGO": true
     },
     {
       "key": "TheAlleyFlash",
@@ -2137,8 +2173,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Outlaw",
-      "inGO": true,
-      "id": 11410
+      "id": 11410,
+      "inGO": true
     },
     {
       "key": "TheBell",
@@ -2146,8 +2182,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Troupe",
-      "inGO": true,
-      "id": 12402
+      "id": 12402,
+      "inGO": true
     },
     {
       "key": "TheBlackSword",
@@ -2155,8 +2191,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Bloodstained",
-      "inGO": true,
-      "id": 11409
+      "id": 11409,
+      "inGO": true
     },
     {
       "key": "TheCatch",
@@ -2164,8 +2200,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Mori",
-      "inGO": true,
-      "id": 13415
+      "id": 13415,
+      "inGO": true
     },
     {
       "key": "TheDaybreakChronicles",
@@ -2173,8 +2209,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Arianna",
-      "inGO": true,
-      "id": 15515
+      "id": 15515,
+      "inGO": true
     },
     {
       "key": "TheDockhandsAssistant",
@@ -2182,8 +2218,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Mechanic",
-      "inGO": true,
-      "id": 11427
+      "id": 11427,
+      "inGO": true
     },
     {
       "key": "TheFirstGreatMagic",
@@ -2191,8 +2227,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Pledge",
-      "inGO": true,
-      "id": 15512
+      "id": 15512,
+      "inGO": true
     },
     {
       "key": "TheFlute",
@@ -2200,8 +2236,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Troupe",
-      "inGO": true,
-      "id": 11402
+      "id": 11402,
+      "inGO": true
     },
     {
       "key": "TheStringless",
@@ -2209,8 +2245,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Troupe",
-      "inGO": true,
-      "id": 15402
+      "id": 15402,
+      "inGO": true
     },
     {
       "key": "TheUnforged",
@@ -2218,8 +2254,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Kunwu",
-      "inGO": true,
-      "id": 12504
+      "id": 12504,
+      "inGO": true
     },
     {
       "key": "TheViridescentHunt",
@@ -2227,8 +2263,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Viridescent",
-      "inGO": true,
-      "id": 15409
+      "id": 15409,
+      "inGO": true
     },
     {
       "key": "TheWidsith",
@@ -2236,8 +2272,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Troupe",
-      "inGO": true,
-      "id": 14402
+      "id": 14402,
+      "inGO": true
     },
     {
       "key": "ThrillingTalesOfDragonSlayers",
@@ -2245,8 +2281,8 @@
       "rarity": 3,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Pulpfic",
-      "inGO": true,
-      "id": 14302
+      "id": 14302,
+      "inGO": true
     },
     {
       "key": "ThunderingPulse",
@@ -2254,8 +2290,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Narukami",
-      "inGO": true,
-      "id": 15509
+      "id": 15509,
+      "inGO": true
     },
     {
       "key": "TidalShadow",
@@ -2263,8 +2299,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Vorpal",
-      "inGO": true,
-      "id": 12425
+      "id": 12425,
+      "inGO": true
     },
     {
       "key": "TomeOfTheEternalFlow",
@@ -2272,8 +2308,17 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Iudex",
-      "inGO": true,
-      "id": 14514
+      "id": 14514,
+      "inGO": true
+    },
+    {
+      "key": "TorrentsOfSpring",
+      "name": "Torrents of Spring",
+      "rarity": 5,
+      "type": "claymore",
+      "icon": "UI_EquipIcon_Claymore_Anchor",
+      "id": 12517,
+      "inGO": false
     },
     {
       "key": "ToukabouShigure",
@@ -2281,8 +2326,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Kasabouzu",
-      "inGO": true,
-      "id": 11422
+      "id": 11422,
+      "inGO": true
     },
     {
       "key": "TravelersHandySword",
@@ -2290,8 +2335,8 @@
       "rarity": 3,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Traveler",
-      "inGO": true,
-      "id": 11303
+      "id": 11303,
+      "inGO": true
     },
     {
       "key": "TulaytullahsRemembrance",
@@ -2299,8 +2344,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Alaya",
-      "inGO": true,
-      "id": 14512
+      "id": 14512,
+      "inGO": true
     },
     {
       "key": "TwinNephrite",
@@ -2308,8 +2353,8 @@
       "rarity": 3,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Phoney",
-      "inGO": true,
-      "id": 14305
+      "id": 14305,
+      "inGO": true
     },
     {
       "key": "UltimateOverlordsMegaMagicSword",
@@ -2317,8 +2362,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Champion",
-      "inGO": true,
-      "id": 12426
+      "id": 12426,
+      "inGO": true
     },
     {
       "key": "UnbreakableDurandarte",
@@ -2326,8 +2371,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_VarkaTunkeldegen",
-      "inGO": false,
-      "id": 390001
+      "id": 390001,
+      "inGO": false
     },
     {
       "key": "UrakuMisugiri",
@@ -2335,8 +2380,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Needle",
-      "inGO": true,
-      "id": 11514
+      "id": 11514,
+      "inGO": true
     },
     {
       "key": "Verdict",
@@ -2344,8 +2389,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_GoldenVerdict",
-      "inGO": true,
-      "id": 12512
+      "id": 12512,
+      "inGO": true
     },
     {
       "key": "VividNotions",
@@ -2353,8 +2398,8 @@
       "rarity": 5,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_VaresaTransformer",
-      "inGO": true,
-      "id": 14519
+      "id": 14519,
+      "inGO": true
     },
     {
       "key": "VortexVanquisher",
@@ -2362,8 +2407,8 @@
       "rarity": 5,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Kunwu",
-      "inGO": true,
-      "id": 13504
+      "id": 13504,
+      "inGO": true
     },
     {
       "key": "WanderingEvenstar",
@@ -2371,8 +2416,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Pleroma",
-      "inGO": true,
-      "id": 14416
+      "id": 14416,
+      "inGO": true
     },
     {
       "key": "WasterGreatsword",
@@ -2380,8 +2425,8 @@
       "rarity": 1,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Aniki",
-      "inGO": true,
-      "id": 12101
+      "id": 12101,
+      "inGO": true
     },
     {
       "key": "WavebreakersFin",
@@ -2389,8 +2434,8 @@
       "rarity": 4,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Maria",
-      "inGO": true,
-      "id": 13416
+      "id": 13416,
+      "inGO": true
     },
     {
       "key": "WaveridingWhirl",
@@ -2398,8 +2443,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Umpakati",
-      "inGO": true,
-      "id": 14430
+      "id": 14430,
+      "inGO": true
     },
     {
       "key": "WhiteIronGreatsword",
@@ -2407,8 +2452,8 @@
       "rarity": 3,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Tin",
-      "inGO": true,
-      "id": 12303
+      "id": 12303,
+      "inGO": true
     },
     {
       "key": "WhiteTassel",
@@ -2416,8 +2461,8 @@
       "rarity": 3,
       "type": "polearm",
       "icon": "UI_EquipIcon_Pole_Ruby",
-      "inGO": true,
-      "id": 13301
+      "id": 13301,
+      "inGO": true
     },
     {
       "key": "Whiteblind",
@@ -2425,8 +2470,8 @@
       "rarity": 4,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Exotic",
-      "inGO": true,
-      "id": 12407
+      "id": 12407,
+      "inGO": true
     },
     {
       "key": "WhitelakeFrostfeather",
@@ -2434,8 +2479,8 @@
       "rarity": 5,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Swanlake",
-      "inGO": true,
-      "id": 11520
+      "id": 11520,
+      "inGO": true
     },
     {
       "key": "WindblumeOde",
@@ -2443,8 +2488,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_Fleurfair",
-      "inGO": true,
-      "id": 15413
+      "id": 15413,
+      "inGO": true
     },
     {
       "key": "WineAndSong",
@@ -2452,8 +2497,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_Outlaw",
-      "inGO": true,
-      "id": 14410
+      "id": 14410,
+      "inGO": true
     },
     {
       "key": "WintersHeavyHeart",
@@ -2461,8 +2506,8 @@
       "rarity": 4,
       "type": "catalyst",
       "icon": "UI_EquipIcon_Catalyst_FrostScepter",
-      "inGO": true,
-      "id": 14437
+      "id": 14437,
+      "inGO": true
     },
     {
       "key": "WolfFang",
@@ -2470,8 +2515,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Boreas",
-      "inGO": true,
-      "id": 11424
+      "id": 11424,
+      "inGO": true
     },
     {
       "key": "WolfsGravestone",
@@ -2479,8 +2524,8 @@
       "rarity": 5,
       "type": "claymore",
       "icon": "UI_EquipIcon_Claymore_Wolfmound",
-      "inGO": true,
-      "id": 12502
+      "id": 12502,
+      "inGO": true
     },
     {
       "key": "XiphosMoonlight",
@@ -2488,8 +2533,8 @@
       "rarity": 4,
       "type": "sword",
       "icon": "UI_EquipIcon_Sword_Pleroma",
-      "inGO": true,
-      "id": 11418
+      "id": 11418,
+      "inGO": true
     },
     {
       "key": "Yayu",
@@ -2497,8 +2542,8 @@
       "rarity": 4,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_MorphYayu_Wind",
-      "inGO": false,
-      "id": 350003
+      "id": 350003,
+      "inGO": false
     },
     {
       "key": "YayuSublimation",
@@ -2506,8 +2551,8 @@
       "rarity": 5,
       "type": "bow",
       "icon": "UI_EquipIcon_Bow_MorphYayu_Great_Wind",
-      "inGO": false,
-      "id": 350004
+      "id": 350004,
+      "inGO": false
     }
   ]
 }
